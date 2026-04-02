@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Keerthi",
+    "email": "keerthi@gmail.com",
+    "phone": "9876543210"
+  },
+  {
+    "id": 2,
+    "name": "Sam",
+    "email": "Sam@gmail.com",
+    "phone": "9123456780"
+  },
+  {
+    "id": 3,
+    "name": "Rajini",
+    "email": "rajini@gmail.com",
+    "phone": "9012345678"
+  },
+  {
+    "id": 4,
+    "name": "Sravani",
+    "email": "sravani@gmail.com",
+    "phone": "9988776655"
+  },
+  {
+    "id": 5,
+    "name": "Harsha",
+    "email": "harsha@gmail.com",
+    "phone": "9871234560"
+  },
+  {
+    "id": 6,
+    "name": "Anil",
+    "email": "anil@gmail.com",
+    "phone": "9001122334"
+  },
+  {
+    "id": 7,
+    "name": "Priya",
+    "email": "priya@gmail.com",
+    "phone": "9556677889"
+  },
+  {
+    "id": 8,
+    "name": "Kiran",
+    "email": "kiran@gmail.com",
+    "phone": "9445566778"
+  },
+  {
+    "id": 9,
+    "name": "Divya",
+    "email": "divya@gmail.com",
+    "phone": "9334455667"
+  },
+  {
+    "id": 10,
+    "name": "Rohit",
+    "email": "rohit@gmail.com",
+    "phone": "9223344556"
+  }
+]
